@@ -1,0 +1,21 @@
+# Agents
+langgraph
+langchain-core
+langchain-openai
+python-dotenv
+langchain-community
+psycopg2-binary
+duckduckgo-search
+ddgs
+yfinance
+
+# Linting & Static Analysis
+flake8
+mypy
+
+# Formatting
+black
+isort
+
+# Git Hooks
+pre-commit
