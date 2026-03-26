@@ -2,12 +2,16 @@
 langgraph
 langchain-core
 langchain-openai
-python-dotenv
 langchain-community
+
+# Tools
 psycopg2-binary
 duckduckgo-search
 ddgs
 yfinance
+
+# Environment Variables
+python-dotenv
 
 # Linting & Static Analysis
 flake8
